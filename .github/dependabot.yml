@@ -12,3 +12,6 @@ updates:
       interval: "weekly"
       day: "sunday"
       time: "12:00"
+    # infra refs move with the embeds in the update-infra PR.
+    ignore:
+      - dependency-name: "ptsouchlos/infra*"
